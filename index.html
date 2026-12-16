@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Yasmin & Vitor · 05.12.2026</title>
+<meta name="description" content="Mostruário de fotos do casamento de Yasmin & Vitor — Petrópolis, 05 de dezembro de 2026.">
+<meta property="og:title" content="Yasmin & Vitor · 05.12.2026">
+<meta property="og:description" content="Um dia para guardar para sempre. Mostruário de fotos do casamento.">
+<meta property="og:image" content="img/hero-l.webp">
+<meta name="theme-color" content="#F3EEE4">
+<link rel="preload" as="image" href="img/hero-l.webp" media="(min-width:761px)">
+<link rel="preload" as="image" href="img/hero-m.webp" media="(max-width:760px)">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;1,300;1,400&family=Space+Grotesk:wght@300;400;500&family=Space+Mono:wght@400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ivory:#F3EEE4; --paper:#FAF7F1; --ink:#1F1D19; --soft:#6E685D;
+  --sage:#68704F; --sage-l:#C9CDB8; --walnut:#8B5E3C; --line:rgba(31,29,25,.14);
+  --serif:"Cormorant Garamond",Georgia,serif;
+  --sans:"Space Grotesk",system-ui,sans-serif;
+  --mono:"Space Mono",ui-monospace,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--ivory);color:var(--ink);font-family:var(--sans);font-weight:300;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{color:inherit}
+.mono{font-family:var(--mono);font-size:11px;letter-spacing:.18em;text-transform:uppercase}
+
+/* ---------- HERO ---------- */
+.hero{position:relative;height:100svh;min-height:560px;overflow:hidden;color:#fff}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:50% 30%;transform:scale(1.06);animation:settle 2.4s cubic-bezier(.2,.7,.2,1) forwards}
+@keyframes settle{to{transform:scale(1)}}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,18,14,.35) 0%,rgba(20,18,14,0) 30%,rgba(20,18,14,.1) 55%,rgba(20,18,14,.72) 100%)}
+.hero-top,.hero-bottom{position:absolute;left:0;right:0;z-index:2;padding:28px clamp(20px,5vw,64px);display:flex;justify-content:space-between;align-items:flex-start}
+.hero-top{top:0}
+.hero-bottom{bottom:0;align-items:flex-end;padding-bottom:clamp(28px,6vh,64px)}
+.names{font-family:var(--serif);font-weight:300;line-height:.86;font-size:clamp(64px,13vw,200px);letter-spacing:-.02em}
+.names em{font-style:italic;color:var(--sage-l);font-size:.7em;padding:0 .08em}
+.hero-meta{text-align:right;display:grid;gap:10px}
+.frame{position:absolute;inset:clamp(12px,2vw,22px);border:1px solid rgba(255,255,255,.35);z-index:2;pointer-events:none}
+.corner{position:absolute;width:14px;height:14px;border-color:#fff;border-style:solid;z-index:3}
+.c1{top:clamp(12px,2vw,22px);left:clamp(12px,2vw,22px);border-width:2px 0 0 2px}
+.c2{top:clamp(12px,2vw,22px);right:clamp(12px,2vw,22px);border-width:2px 2px 0 0}
+.c3{bottom:clamp(12px,2vw,22px);left:clamp(12px,2vw,22px);border-width:0 0 2px 2px}
+.c4{bottom:clamp(12px,2vw,22px);right:clamp(12px,2vw,22px);border-width:0 2px 2px 0}
+.rec{display:inline-flex;align-items:center;gap:8px}
+.rec i{width:7px;height:7px;border-radius:50%;background:#E8B4A0;animation:blink 1.6s infinite}
+@keyframes blink{50%{opacity:.2}}
+.scroll{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);z-index:3;width:1px;height:46px;background:linear-gradient(#fff,transparent);animation:drop 2s infinite}
+@keyframes drop{0%{transform:translate(-50%,-10px);opacity:0}40%{opacity:1}100%{transform:translate(-50%,10px);opacity:0}}
+
+/* ---------- INTRO / MESSAGE ---------- */
+section{padding:clamp(72px,12vw,150px) clamp(20px,6vw,80px)}
+.wrap{max-width:1180px;margin:0 auto}
+.intro{display:grid;grid-template-columns:1fr 2fr;gap:clamp(32px,6vw,96px);align-items:start}
+.label{display:flex;gap:12px;align-items:center;color:var(--sage)}
+.label::before{content:"";width:28px;height:1px;background:currentColor}
+.intro h2{font-family:var(--serif);font-weight:300;font-size:clamp(38px,5.4vw,72px);line-height:1.02;letter-spacing:-.01em;margin-bottom:34px}
+.intro h2 em{color:var(--walnut)}
+.intro p{font-size:clamp(16px,1.35vw,18.5px);line-height:1.75;color:#3a362f;max-width:62ch}
+.intro p+p{margin-top:18px}
+.sign{margin-top:36px;font-family:var(--serif);font-style:italic;font-size:26px;color:var(--sage)}
+.data{display:grid;gap:22px;padding-top:10px}
+.data div{border-top:1px solid var(--line);padding-top:12px;display:grid;gap:6px}
+.data b{text-transform:none;font-family:var(--serif);font-weight:400;font-size:26px;letter-spacing:.01em}
+.data span{color:var(--soft)}
+
+/* ---------- CHAPTERS ---------- */
+.chapter{padding-top:0}
+.ch-head{display:flex;justify-content:space-between;align-items:flex-end;border-bottom:1px solid var(--line);padding-bottom:18px;margin-bottom:28px;gap:20px;flex-wrap:wrap}
+.ch-head h3{font-family:var(--serif);font-weight:300;font-size:clamp(40px,6vw,84px);line-height:.9}
+.ch-head h3 small{display:block;margin-bottom:12px;color:var(--sage)}
+.ch-head p{max-width:36ch;color:var(--soft);line-height:1.6;font-size:15px}
+.grid{display:flex;gap:14px;align-items:flex-start}
+.col{flex:1;min-width:0}
+.ph{margin-bottom:14px;position:relative;cursor:zoom-in;background:#E7E1D5;overflow:hidden;opacity:0;transform:translateY(24px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.ph.in{opacity:1;transform:none}
+.ph img{width:100%;height:auto;transition:transform 1.2s cubic-bezier(.2,.7,.2,1),filter .6s}
+.ph:hover img{transform:scale(1.035)}
+.ph .tag{position:absolute;left:10px;bottom:10px;color:#fff;opacity:0;transition:opacity .4s;mix-blend-mode:difference}
+.ph:hover .tag{opacity:1}
+.quote{text-align:center;padding:clamp(70px,11vw,140px) 20px}
+.quote p{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(28px,3.6vw,48px);line-height:1.25;max-width:24ch;margin:0 auto}
+.quote .mono{display:block;margin-top:24px;color:var(--sage)}
+
+/* ---------- CTA ---------- */
+.cta{background:var(--ink);color:var(--ivory);text-align:center;position:relative;overflow:hidden}
+.cta .mono{color:var(--sage-l)}
+.cta h2{font-family:var(--serif);font-weight:300;font-size:clamp(44px,7vw,96px);line-height:.95;margin:22px 0 26px}
+.cta h2 em{color:var(--sage-l)}
+.cta p{max-width:52ch;margin:0 auto 44px;line-height:1.75;color:#CFC8BA}
+.btn{display:inline-flex;align-items:center;gap:18px;padding:20px 30px 20px 34px;border:1px solid var(--sage-l);color:var(--ivory);text-decoration:none;font-family:var(--mono);font-size:12px;letter-spacing:.2em;text-transform:uppercase;position:relative;overflow:hidden;transition:color .5s}
+.btn::before{content:"";position:absolute;inset:0;background:var(--sage-l);transform:translateY(101%);transition:transform .5s cubic-bezier(.2,.7,.2,1);z-index:0}
+.btn:hover{color:var(--ink)} .btn:hover::before{transform:none}
+.btn *{position:relative;z-index:1}
+.btn svg{width:18px;height:18px;transition:transform .5s}
+.btn:hover svg{transform:translateX(4px)}
+.cta small{display:block;margin-top:22px;color:#8E877A}
+.mono-big{position:absolute;font-family:var(--serif);font-style:italic;font-size:46vw;line-height:1;color:rgba(255,255,255,.03);left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none;white-space:nowrap}
+
+footer{background:var(--ink);color:#8E877A;border-top:1px solid rgba(255,255,255,.08);padding:26px clamp(20px,6vw,80px);display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+footer a{text-decoration:none;color:var(--ivory)}
+
+/* ---------- LIGHTBOX ---------- */
+.lb{position:fixed;inset:0;background:rgba(18,17,14,.96);z-index:50;display:none;align-items:center;justify-content:center;touch-action:pan-y}
+.lb.open{display:flex}
+.lb img{max-width:92vw;max-height:84vh;object-fit:contain;box-shadow:0 20px 80px rgba(0,0,0,.5);opacity:0;transition:opacity .35s}
+.lb img.ok{opacity:1}
+.lb button{position:absolute;background:none;border:0;color:#fff;cursor:pointer;padding:18px;font-family:var(--mono);font-size:12px;letter-spacing:.2em}
+.lb .x{top:10px;right:10px}
+.lb .pv{left:6px;top:50%;transform:translateY(-50%);font-size:28px}
+.lb .nx{right:6px;top:50%;transform:translateY(-50%);font-size:28px}
+.lb .cnt{position:absolute;bottom:18px;left:50%;transform:translateX(-50%);color:#bdb6a8}
+
+@media (max-width:760px){
+  .intro{grid-template-columns:1fr}
+  .data{grid-template-columns:1fr 1fr;order:2}
+  .grid{gap:8px}
+  .hero-top span:last-child{display:none}
+  .hero img{object-position:50% 20%}
+  .ph{margin-bottom:8px}
+  .hero-bottom{flex-direction:column;align-items:flex-start;gap:22px}
+  .hero-meta{text-align:left}
+  .lb .pv,.lb .nx{display:none}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.ph{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+
+<header class="hero">
+  <picture><source media="(max-width:760px)" srcset="img/hero-m.webp"><img src="img/hero-l.webp" alt="Yasmin e Vitor sorrindo juntos no dia do casamento" fetchpriority="high"></picture>
+  <div class="frame"></div><span class="corner c1"></span><span class="corner c2"></span><span class="corner c3"></span><span class="corner c4"></span>
+  <div class="hero-top mono">
+    <span class="rec"><i></i>Mostruário · Casamento</span>
+    <span>Petrópolis — RJ</span>
+  </div>
+  <div class="hero-bottom">
+    <h1 class="names">Yasmin<em>&amp;</em><br>Vitor</h1>
+    <div class="hero-meta mono">
+      <span>05 · 12 · 2026</span>
+      <span>25 frames selecionados</span>
+    </div>
+  </div>
+  <span class="scroll"></span>
+</header>
+
+<section>
+  <div class="wrap intro">
+    <div class="data mono">
+      <div><span>Data</span><b>05.12.2026</b></div>
+      <div><span>Cidade</span><b>Petrópolis</b></div>
+      <div><span>Capítulos</span><b>O Sim · A Festa</b></div>
+    </div>
+    <div>
+      <p class="label mono" style="margin-bottom:26px">Para Yasmin &amp; Vitor</p>
+      <h2>Um <em>sim</em> que começou<br>muito antes deste dia.</h2>
+      <p>Foi uma honra estar ao lado de vocês e registrar cada detalhe: os olhares, os abraços apertados, as mãos que se encontraram e as pessoas queridas que vieram celebrar esse amor.</p>
+      <p>Que Deus abençoe este lar que começa agora. Que a casa de vocês seja cheia de paz, de risadas e de paciência nos dias difíceis. Que o amor de hoje seja só o começo de uma vida inteira caminhando juntos.</p>
+      <p class="sign">Com carinho, Max</p>
+    </div>
+  </div>
+</section>
+
+<section class="chapter">
+  <div class="wrap">
+    <div class="ch-head">
+      <h3><small class="mono">Capítulo I · Cerimônia</small>O Sim</h3>
+      <p>Da chegada da noiva às alianças, as assinaturas e o primeiro beijo como marido e mulher.</p>
+    </div>
+    <div class="grid" id="g1"></div>
+  </div>
+</section>
+
+<div class="quote">
+  <p>“Assim, eles já não são dois, mas uma só carne.”</p>
+  <span class="mono">Mateus 19:6</span>
+</div>
+
+<section class="chapter">
+  <div class="wrap">
+    <div class="ch-head">
+      <h3><small class="mono">Capítulo II · Celebração</small>A Festa</h3>
+      <p>Os detalhes, a família, os amigos e a alegria de comemorar juntos.</p>
+    </div>
+    <div class="grid" id="g2"></div>
+  </div>
+</section>
+
+<section class="cta">
+  <span class="mono-big">Y&amp;V</span>
+  <div class="wrap" style="position:relative">
+    <span class="mono">Galeria completa · Alta resolução</span>
+    <h2>Todas as suas<br><em>memórias</em> estão aqui.</h2>
+    <p>Este foi só um gostinho. No Drive vocês encontram todas as fotos do casamento, em alta resolução, prontas para baixar, imprimir e guardar para sempre.</p>
+    <a class="btn" href="https://drive.google.com/drive/folders/1SMFGPK5ZbgcCjNORZwVHG4CCb9wRhy5i?usp=drive_link" target="_blank" rel="noopener">
+      <span>Acessar todas as fotos</span>
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 12h15M13 6l6 6-6 6"/></svg>
+    </a>
+    <small class="mono">Abre a pasta no Google Drive</small>
+  </div>
+</section>
+
+<footer class="mono">
+  <span>Fotografia · Max Martins</span>
+  <a href="https://instagram.com/omaxmartins" target="_blank" rel="noopener">@omaxmartins</a>
+  <span>Petrópolis · RJ</span>
+</footer>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Foto ampliada">
+  <button class="x" aria-label="Fechar">FECHAR ✕</button>
+  <button class="pv" aria-label="Anterior">←</button>
+  <img alt="">
+  <button class="nx" aria-label="Próxima">→</button>
+  <span class="cnt mono"></span>
+</div>
+
+<script>
+const P=[[1,1365,2048,"Flores sobre a mesa"],[2,1365,2048,"A noiva chegando"],[3,1365,2048,"Yasmin"],[4,1365,2048,"Vitor à espera"],[5,1365,2048,"Entrada da noiva"],[6,1365,2048,"As alianças"],[7,1365,2048,"A caixinha"],[8,1365,2048,"Os votos"],[9,1365,2048,"Sorriso"],[10,2048,1214,"Mãos"],[11,1365,2048,"A aliança"],[12,1365,2048,"Um beijo na mão"],[13,1625,2048,"O beijo"],[14,1474,2048,"O beijo"],[15,2048,1251,"Aplausos"],[16,1365,2048,"A assinatura"],[17,1365,2048,"Casados"],[18,2048,1634,"Família"],[19,1413,2048,"Os pequenos"],
+         [20,2048,1365,"Lembrancinhas"],[21,1365,2048,"Os noivos"],[22,1365,2048,"Carinho"],[23,2048,1365,"As amigas"],[24,1365,2048,"Mãos dadas"],[25,2048,1328,"Celebração"]];
+const pad=n=>String(n).padStart(2,"0");
+const figs={g1:[],g2:[]};
+P.forEach(([n,w,h,alt])=>{
+  const f=document.createElement("figure");f.className="ph";f.dataset.i=n-1;f.dataset.r=h/w;
+  f.innerHTML=`<img src="img/${pad(n)}-s.webp" width="${w}" height="${h}" loading="lazy" decoding="async" alt="${alt}"><span class="tag mono">${pad(n)} / ${P.length}</span>`;
+  figs[n<=19?"g1":"g2"].push(f);
+});
+function layout(){
+  const k=innerWidth<=760?2:3;
+  for(const id in figs){
+    const g=document.getElementById(id);if(g.dataset.k==k)continue;g.dataset.k=k;g.innerHTML="";
+    const cols=[...Array(k)].map(()=>{const c=document.createElement("div");c.className="col";g.appendChild(c);return{c,h:0}});
+    figs[id].forEach(f=>{const t=cols.reduce((a,b)=>b.h<a.h-0.01?b:a);t.c.appendChild(f);t.h+= +f.dataset.r+0.02});
+  }
+}
+layout();addEventListener("resize",layout);
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}}),{rootMargin:"0px 0px -8% 0px"});
+document.querySelectorAll(".ph").forEach(el=>io.observe(el));
+
+const lb=document.getElementById("lb"),li=lb.querySelector("img"),cnt=lb.querySelector(".cnt");let cur=0;
+function show(i){cur=(i+P.length)%P.length;li.classList.remove("ok");li.onload=()=>li.classList.add("ok");li.src=`img/${pad(P[cur][0])}-l.webp`;li.alt=P[cur][3];cnt.textContent=`${pad(cur+1)} / ${P.length}`;
+  const nx=new Image();nx.src=`img/${pad(P[(cur+1)%P.length][0])}-l.webp`;}
+function open(i){show(i);lb.classList.add("open");document.body.style.overflow="hidden"}
+function close(){lb.classList.remove("open");document.body.style.overflow=""}
+document.querySelectorAll(".ph").forEach(f=>f.onclick=()=>open(+f.dataset.i));
+lb.querySelector(".x").onclick=close;lb.querySelector(".pv").onclick=e=>{e.stopPropagation();show(cur-1)};lb.querySelector(".nx").onclick=e=>{e.stopPropagation();show(cur+1)};
+lb.onclick=e=>{if(e.target===lb)close()};
+addEventListener("keydown",e=>{if(!lb.classList.contains("open"))return;if(e.key==="Escape")close();if(e.key==="ArrowRight")show(cur+1);if(e.key==="ArrowLeft")show(cur-1)});
+let sx=null;lb.addEventListener("touchstart",e=>sx=e.touches[0].clientX,{passive:true});
+lb.addEventListener("touchend",e=>{if(sx===null)return;const d=e.changedTouches[0].clientX-sx;if(Math.abs(d)>50)show(cur+(d<0?1:-1));sx=null});
+</script>
+</body>
+</html>
